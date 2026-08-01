@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EST METRO TUNNEL BUKAVU | Metro Snack Bar • Metro Tunnel VIP • Metro Taxi Service</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP ANNOUNCEMENT MARQUEE -->
+    <div class="top-marquee-bar">
+        <div class="marquee-content">
+            <span><i class="fa-solid fa-crown icon-yellow"></i> <strong>EST METRO TUNNEL BUKAVU :</strong> Restaurant, Nightclub VIP & Taxi Service 24/7.</span>
+            <span><i class="fa-solid fa-utensils icon-red"></i> <strong>METRO SNACK BAR :</strong> Spécialités Poissons Capitaines & Tilapias frais du Lac Kivu grillés au feu de bois.</span>
+            <span><i class="fa-solid fa-glass-cheers icon-gold"></i> <strong>METRO TUNNEL VIP :</strong> Bouteilles de Prestige, Don Julio 1942, Champagnes & Nightclub.</span>
+            <span><i class="fa-solid fa-taxi icon-yellow"></i> <strong>METRO TAXI SERVICE 24/7 :</strong> Transport VIP New York Style avec Wi-Fi & rafraîchissements.</span>
+            <span><i class="fa-solid fa-mobile-screen-button icon-green"></i> <strong>PAIEMENTS EN LIGNE :</strong> Airtel Money • M-Pesa • Orange Money • Cash.</span>
+        </div>
+    </div>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="brand-logo">
+                <span class="brand-metro">EST METRO</span>
+                <span class="brand-group">TUNNEL</span>
+                <span class="brand-tag">BUKAVU</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero" class="active"><i class="fa-solid fa-house"></i> Accueil</a></li>
+                <li><a href="#restaurant"><i class="fa-solid fa-utensils text-red"></i> Metro Snack Bar</a></li>
+                <li><a href="#club"><i class="fa-solid fa-champagne-glasses text-gold"></i> Metro Tunnel VIP</a></li>
+                <li><a href="#engagements"><i class="fa-solid fa-shield-heart text-pink"></i> Nos Qualités</a></li>
+                <li><a href="#taxi"><i class="fa-solid fa-taxi text-yellow"></i> Metro Taxi (24/7)</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn-nav-cart" onclick="toggleCartDrawer()">
+                    <i class="fa-solid fa-bag-shopping"></i> Mon Panier
+                    <span class="nav-cart-badge" id="navCartBadge">0</span>
+                </button>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION WITH SLIDING FOOD SHOWCASE & CLUB VIBES -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="pulse-dot"></span> BUKAVU, RDC • AV. MANIEMA (REF. ANCIEN NEGRITA)
+            </div>
+
+            <h1 class="hero-title">
+                EST METRO TUNNEL<br>
+                <div class="sliding-words-wrapper">
+                    <span class="sliding-word word-1">METRO SNACK BAR 🍽️</span>
+                    <span class="sliding-word word-2">METRO TUNNEL CLUB 🍾</span>
+                    <span class="sliding-word word-3">METRO TAXI SERVICE 🚕</span>
+                </div>
+            </h1>
+
+            <p class="hero-subtitle">
+                Le complexe Resto-Club & Transport N°1 à Bukavu. Dégustez nos poissons du Lac Kivu grillés au charbon, profitez du meilleur de la nuit VIP et déplacez-vous en toute sécurité 24/7.
+            </p>
+
+            <!-- ANIMATED SLIDING FOOD & BOTTLES SHOWCASE BANNER -->
+            <div class="hero-food-carousel-wrapper">
+                <div class="hero-food-carousel">
+                    
+                    <div class="food-slide-card" onclick="location.href='#restaurant'">
+                        <img src="images/tilapia_capitaine_platter.jpg" alt="Poisson Capitaine Grillé">
+                        <div class="slide-badge">🐟 Poisson Capitaine & Tilapia Grillé</div>
+                    </div>
+
+                    <div class="food-slide-card" onclick="location.href='#restaurant'">
+                        <img src="images/barbecue_banquet.jpg" alt="Barbecue Brochettes">
+                        <div class="slide-badge">🍖 Banquet Brochettes & Poulet Braisé</div>
+                    </div>
+
+                    <div class="food-slide-card" onclick="location.href='#club'">
+                        <img src="images/don_julio_1942.jpg" alt="Don Julio 1942 Tequila">
+                        <div class="slide-badge">🍾 Don Julio 1942 & Champagnes VIP</div>
+                    </div>
+
+                    <div class="food-slide-card" onclick="location.href='#club'">
+                        <img src="images/jw_blue_label.jpg" alt="Johnnie Walker Blue Label">
+                        <div class="slide-badge">🥃 Johnnie Walker Blue Label & Hennessy</div>
+                    </div>
+
+                    <div class="food-slide-card" onclick="location.href='#restaurant'">
+                        <img src="images/primus_beer.jpg" alt="Bières Glacées Primus & Guinness">
+                        <div class="slide-badge">🍺 Bières Glacées & Cocktails Maison</div>
+                    </div>
+
+                    <div class="food-slide-card" onclick="location.href='#taxi'">
+                        <img src="images/metro_taxi_flyer.jpg" alt="Metro Taxi Service 24/7">
+                        <div class="slide-badge">🚕 Metro Taxi Service 24/7</div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#restaurant" class="btn btn-food">
+                    <i class="fa-solid fa-utensils"></i> Menu & Commander Repas
+                </a>
+                <a href="#club" class="btn btn-club">
+                    <i class="fa-solid fa-gem"></i> Cave VIP & Bouteilles
+                </a>
+                <a href="#taxi" class="btn btn-taxi">
+                    <i class="fa-solid fa-taxi"></i> Service Taxi 24/7
+                </a>
+            </div>
+
+            <!-- QUICK MOBILE MONEY PAYMENT BANNER -->
+            <div class="momo-accept-banner">
+                <span class="momo-label">Commandez en ligne et payez par Mobile Money :</span>
+                <div class="momo-badges">
+                    <span class="momo-chip airtel"><i class="fa-solid fa-signal"></i> Airtel Money</span>
+                    <span class="momo-chip mpesa"><i class="fa-solid fa-mobile"></i> M-Pesa</span>
+                    <span class="momo-chip orange"><i class="fa-solid fa-wifi"></i> Orange Money</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFINITE WORD SLIDER (KEYWORDS MARQUEE) -->
+    <div class="word-marquee-container">
+        <div class="word-marquee">
+            <span>🐟 POISSONS CAPITAINES & TILAPIAS GRILLÉS AU CHARBON DE BOIS</span>
+            <span>✦</span>
+            <span>🍾 DON JULIO 1942, HENNESSY, BELAIRE & BLUE LABEL</span>
+            <span>✦</span>
+            <span>🚕 TAXI JAUNE ET NOIR (STYLE NEW YORK) 24H/24</span>
+            <span>✦</span>
+            <span>📶 WI-FI & RAFRAÎCHISSEMENTS À BORD</span>
+            <span>✦</span>
+            <span>👑 CHEZ NOUS, LE CLIENT EST ROI</span>
+            <span>✦</span>
+            <span>⚡ PAIEMENT MOBILE MONEY INSTANTANÉ</span>
+        </div>
+    </div>
+
+    <!-- MAIN SECTION 1 (TOP/MAIN): METRO SNACK BAR & RESTAURANT (E-COMMERCE STOREFRONT) -->
+    <section id="restaurant" class="section restaurant-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge badge-red"><i class="fa-solid fa-utensils"></i> GASTRONOMIE & REPAS EN LIGNE</span>
+                <h2 class="section-title">METRO SNACK BAR</h2>
+                <p class="section-subtitle">
+                    Savourez nos grillades faites maison à Bukavu. Nos poissons Capitaines et Tilapias frais du Lac Kivu sont assaisonnés avec nos marinades et grillés au charbon de bois. Commandez directement en ligne !
+                </p>
+            </div>
+
+            <!-- CATEGORY FILTER TABS -->
+            <div class="filter-tabs-bar">
+                <button class="filter-chip active" onclick="filterCategory('all', this)">Tous les Plats</button>
+                <button class="filter-chip" onclick="filterCategory('fish', this)"><i class="fa-solid fa-fish"></i> Poissons & Grillades</button>
+                <button class="filter-chip" onclick="filterCategory('barbecue', this)"><i class="fa-solid fa-fire"></i> Brochettes & Platters</button>
+                <button class="filter-chip" onclick="filterCategory('drinks', this)"><i class="fa-solid fa-beer-mug-empty"></i> Bières & Boissons Glacées</button>
+            </div>
+
+            <!-- E-COMMERCE PRODUCTS GRID -->
+            <div class="products-ecommerce-grid">
+                
+                <!-- Product 1 -->
+                <div class="product-card" data-category="fish">
+                    <div class="product-image-box">
+                        <img src="images/grilled_fish_1.jpg" alt="Poisson Capitaine Entier Grillé">
+                        <span class="product-tag tag-red">Spécialité Maison</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Poisson Capitaine Entier Grillé</h4>
+                        <p class="product-desc">Pêché le matin même au Lac Kivu, mariné aux aromates locaux, citron vert, tomates fraîches & oignons rouges.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$15.00</span>
+                                <span class="cdf-price">~42,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p1', 'Poisson Capitaine Entier Grillé', 15.00, 'images/grilled_fish_1.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="fish">
+                    <div class="product-image-box">
+                        <img src="images/grilled_fish_2.jpg" alt="Poisson Tilapia Braisé au Feu de Bois">
+                        <span class="product-tag tag-gold">100% Frais du Lac</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Poisson Tilapia Braisé au Feu de Bois</h4>
+                        <p class="product-desc">Tilapia entier grillé croustillant à l'extérieur et tendre à l'intérieur, servi avec marinade piquante à l'ail et gingembre.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$14.00</span>
+                                <span class="cdf-price">~39,200 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p2', 'Poisson Tilapia Braisé au Feu de Bois', 14.00, 'images/grilled_fish_2.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="fish">
+                    <div class="product-image-box">
+                        <img src="images/tilapia_capitaine_platter.jpg" alt="Grand Plateau Tilapia & Capitaine Royale">
+                        <span class="product-tag tag-red">Pour 2-3 Personnes</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Grand Plateau Tilapia & Capitaine Royale</h4>
+                        <p class="product-desc">Assortiment généreux de 2 grands poissons grillés servis sur planche en bois avec assortiment de sauces et légumes braisés.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$30.00</span>
+                                <span class="cdf-price">~84,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p3', 'Grand Plateau Tilapia & Capitaine Royale', 30.00, 'images/tilapia_capitaine_platter.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="barbecue">
+                    <div class="product-image-box">
+                        <img src="images/grilled_fish_whisky.jpg" alt="Combo Grillade & Whisky Double Black">
+                        <span class="product-tag tag-purple">Best-Seller VIP</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Combo Grillade & Whisky Double Black</h4>
+                        <p class="product-desc">Grand poisson grillé accompagné d'un plateau mixte de viandes braisées et servi avec 1 bouteille Johnnie Walker Double Black.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$45.00</span>
+                                <span class="cdf-price">~126,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p4', 'Combo Grillade & Whisky Double Black', 45.00, 'images/grilled_fish_whisky.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="barbecue">
+                    <div class="product-image-box">
+                        <img src="images/barbecue_banquet.jpg" alt="Banquet Barbecue Brochettes & Poulet">
+                        <span class="product-tag tag-green">Pour Groupes & Fêtes</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Banquet Barbecue Brochettes & Poulet</h4>
+                        <p class="product-desc">Banquet complet composé de brochettes de bœuf mariné, cuisses de poulet rôties et frites de bananes plantains (Makemba).</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$35.00</span>
+                                <span class="cdf-price">~98,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p5', 'Banquet Barbecue Brochettes & Poulet', 35.00, 'images/barbecue_banquet.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="drinks">
+                    <div class="product-image-box">
+                        <img src="images/primus_beer.jpg" alt="Bière Primus Glacée en Bouteille">
+                        <span class="product-tag tag-gold">Bière Locale Premium</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Bière Primus Glacée en Bouteille</h4>
+                        <p class="product-desc">La grande classique rafraîchissante de Bukavu, servie frappée dans son verre traditionnel à facettes.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$2.50</span>
+                                <span class="cdf-price">~7,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p6', 'Bière Primus Glacée', 2.50, 'images/primus_beer.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="drinks">
+                    <div class="product-image-box">
+                        <img src="images/guinness_export.jpg" alt="Guinness Special Export">
+                        <span class="product-tag tag-red">Importé & Intense</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Guinness Special Export (Bouteille)</h4>
+                        <p class="product-desc">Bière brune riche, crémeuse et maltée. Parfaite pour accompagner vos plats de poisson braisé.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$3.50</span>
+                                <span class="cdf-price">~9,800 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p7', 'Guinness Special Export', 3.50, 'images/guinness_export.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card" data-category="drinks">
+                    <div class="product-image-box">
+                        <img src="images/heineken_beer.jpg" alt="Heineken Pure Malt Lager">
+                        <span class="product-tag tag-green">Bouteille Glacée</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Heineken Pure Malt Lager (50cl)</h4>
+                        <p class="product-desc">Bière blonde de renommée internationale, servie ultra-fraîche à votre table ou livrée à domicile.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$3.00</span>
+                                <span class="cdf-price">~8,400 CDF</span>
+                            </div>
+                            <button class="btn-add-bag" onclick="addToCart('p8', 'Heineken Pure Malt Lager', 3.00, 'images/heineken_beer.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN SECTION 2 (MIDDLE): METRO TUNNEL CLUB (VIP LOUNGE & BOTTLE STORE) -->
+    <section id="club" class="section club-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge badge-purple"><i class="fa-solid fa-champagne-glasses"></i> VIE NOCTURNE & CAVE VIP</span>
+                <h2 class="section-title">METRO TUNNEL CLUB</h2>
+                <p class="section-subtitle">
+                    Le sanctuaire de la nuit à Bukavu. Commandez vos bouteilles d'exception en ligne ou réservez votre Carré VIP pour une soirée d'élite.
+                </p>
+            </div>
+
+            <!-- BOTTLE SHOP BOUTIQUE -->
+            <div class="bottle-shop-header text-center mb-4">
+                <h3><i class="fa-solid fa-wine-bottle text-gold"></i> Bouteilles VIP Disponibles au Bar & Livraison</h3>
+            </div>
+
+            <div class="products-ecommerce-grid bottle-grid">
+                
+                <!-- Bottle 1 -->
+                <div class="product-card card-dark-vip">
+                    <div class="product-image-box">
+                        <img src="images/don_julio_1942.jpg" alt="Tequila Don Julio 1942 Añejo">
+                        <span class="product-tag tag-gold"><i class="fa-solid fa-crown"></i> Luxe Absolu</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tequila Don Julio 1942 Añejo</h4>
+                        <p class="product-desc">Tequila d'exception vieillie artisanalement en fûts de chêne américain. Bouteille iconique livrée dans son coffret luxe d'origine.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$320.00</span>
+                                <span class="cdf-price">~896,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag btn-gold-bag" onclick="addToCart('b1', 'Don Julio 1942 Añejo', 320.00, 'images/don_julio_1942.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottle 2 -->
+                <div class="product-card card-dark-vip">
+                    <div class="product-image-box">
+                        <img src="images/jw_blue_label.jpg" alt="Johnnie Walker Blue Label">
+                        <span class="product-tag tag-purple"><i class="fa-solid fa-gem"></i> Prestige Rare</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Johnnie Walker Blue Label (70cl)</h4>
+                        <p class="product-desc">Le chef-d'œuvre inégalé de la maison Johnnie Walker. Assemblage des plus rares whiskies écossais numérotés.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$280.00</span>
+                                <span class="cdf-price">~784,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag btn-gold-bag" onclick="addToCart('b2', 'Johnnie Walker Blue Label', 280.00, 'images/jw_blue_label.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottle 3 -->
+                <div class="product-card card-dark-vip">
+                    <div class="product-image-box">
+                        <img src="images/jw_collection.jpg" alt="Collection Johnnie Walker Scotch">
+                        <span class="product-tag tag-gold">Pack Dégustation VIP</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Collection Johnnie Walker Prestige</h4>
+                        <p class="product-desc">Gamme complète Johnnie Walker (Red Label, Black Label, Double Black, Gold Reserve & 18 Years) pour vos grandes tables VIP.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$180.00</span>
+                                <span class="cdf-price">~504,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag btn-gold-bag" onclick="addToCart('b3', 'Collection Johnnie Walker', 180.00, 'images/jw_collection.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottle 4 -->
+                <div class="product-card card-dark-vip">
+                    <div class="product-image-box">
+                        <img src="images/belaire_rose.jpg" alt="Luc Belaire Rare Rosé Champagne">
+                        <span class="product-tag tag-pink">Sparkling Glamour</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Luc Belaire Rare Rosé Champagne</h4>
+                        <p class="product-desc">Effervescent français raffiné aux notes intenses de mûres et fraises fraîches. La bouteille culte des nuits de fête.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$110.00</span>
+                                <span class="cdf-price">~308,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag btn-gold-bag" onclick="addToCart('b4', 'Luc Belaire Rare Rosé', 110.00, 'images/belaire_rose.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottle 5 -->
+                <div class="product-card card-dark-vip">
+                    <div class="product-image-box">
+                        <img src="images/vip_drinks_belaire.jpg" alt="Luc Belaire Rare Luxe & Gold">
+                        <span class="product-tag tag-gold">Célébration VIP</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Luc Belaire Rare Luxe & Gold</h4>
+                        <p class="product-desc">Bouteille lumineuse d'exception pour vos tables de fête et anniversaires au Metro Tunnel Club.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$100.00</span>
+                                <span class="cdf-price">~280,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag btn-gold-bag" onclick="addToCart('b5', 'Luc Belaire Rare Luxe & Gold', 100.00, 'images/vip_drinks_belaire.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottle 6 -->
+                <div class="product-card card-dark-vip">
+                    <div class="product-image-box">
+                        <img src="images/vip_drinks_hennessy.jpg" alt="Hennessy VS Cognac & Glenfiddich">
+                        <span class="product-tag tag-red">Cognac Incontournable</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Hennessy VS Cognac (70cl)</h4>
+                        <p class="product-desc">Cognac riche et corsé avec des notes de chêne et de vanille. Servi avec glaçons ou sodas de votre choix.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="usd-price">$90.00</span>
+                                <span class="cdf-price">~252,000 CDF</span>
+                            </div>
+                            <button class="btn-add-bag btn-gold-bag" onclick="addToCart('b6', 'Hennessy VS Cognac', 90.00, 'images/vip_drinks_hennessy.jpg')">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter au Sac
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- VIP TABLE RESERVATION FORM -->
+            <div class="club-reservation-box mt-5">
+                <div class="grid grid-2">
+                    <div class="vip-info-side">
+                        <img src="images/metro_tunnel_logo.jpg" alt="Metro Tunnel VIP" class="club-logo-img mb-3">
+                        <h3>Réservez Votre Carré VIP</h3>
+                        <p>Profitez d'un espace privilégié avec service de bouteilles dédié, sécurité privée et chauffeur Metro Taxi retour offert pour votre sécurité.</p>
+                        <div class="vip-perks-list">
+                            <div class="perk-item"><i class="fa-solid fa-shield-halved text-gold"></i> Service de sécurité et accès VIP prioritaire.</div>
+                            <div class="perk-item"><i class="fa-solid fa-taxi text-yellow"></i> <strong>20% de remise</strong> sur votre trajet retour en Metro Taxi.</div>
+                            <div class="perk-item"><i class="fa-solid fa-bolt text-green"></i> Confirmation immédiate par Mobile Money.</div>
+                        </div>
+                    </div>
+
+                    <div class="booking-card club-booking-card">
+                        <div class="card-header">
+                            <h3><i class="fa-solid fa-gem text-gold"></i> Formule VIP & Réservation</h3>
+                        </div>
+
+                        <form id="clubForm" onsubmit="handleClubBooking(event)">
+                            <div class="form-group">
+                                <label for="vipPackage"><i class="fa-solid fa-wine-glass text-gold"></i> Choisissez votre Formule</label>
+                                <select id="vipPackage" required>
+                                    <option value="Formule Silver ($80) - 1 Black Label + Table VIP">Formule Silver ($80) - 1 Black Label + Table VIP</option>
+                                    <option value="Formule Gold ($150) - 1 Hennessy VS + Luc Belaire + Carré VIP">Formule Gold ($150) - 1 Hennessy VS + Luc Belaire + Carré VIP</option>
+                                    <option value="Formule Platinum ($250) - Don Julio + Belaire + Taxi VIP Offert">Formule Platinum ($250) - Don Julio 1942 + Champagne + Taxi VIP Offert</option>
+                                </select>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookingDate"><i class="fa-solid fa-calendar"></i> Date de Soirée</label>
+                                    <input type="date" id="bookingDate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="guestCount"><i class="fa-solid fa-user-group"></i> Passagers / Invités</label>
+                                    <input type="number" id="guestCount" min="1" max="15" value="4" required>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold-full btn-block">
+                                <i class="fa-solid fa-cart-plus"></i> Ajouter Réservation VIP au Panier
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: NOS QUALITÉS & ENGAGEMENTS -->
+    <section id="engagements" class="section esprit-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge badge-yellow"><i class="fa-solid fa-star"></i> EXCELLENCE & SÉCURITÉ</span>
+                <h2 class="section-title">Les Engagements Est Metro Tunnel</h2>
+                <p class="section-subtitle">
+                    Nous mettons la qualité de nos ingrédients, le professionnalisme de notre service et votre sécurité au cœur de toutes nos activités à Bukavu.
+                </p>
+            </div>
+
+            <!-- ANONYMOUS / QUALITIES CARDS -->
+            <div class="grid grid-3 reviews-grid">
+                
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Des poissons frais du Lac Kivu sélectionnés chaque matin et cuits au charbon de bois avec nos marinades maison. Livraison rapide à domicile via Metro Taxi."
+                    </p>
+                    <div class="reviewer-info">
+                        <div class="avatar-circle"><i class="fa-solid fa-fish"></i></div>
+                        <div>
+                            <h5>100% Frais & Grillé</h5>
+                            <span>Metro Snack Bar • Spécialité Poisson</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Service de bouteilles prestigieux avec les plus grandes marques mondiales (Don Julio 1942, Hennessy, Belaire, Blue Label) servies glacées à votre Carré VIP."
+                    </p>
+                    <div class="reviewer-info">
+                        <div class="avatar-circle"><i class="fa-solid fa-gem"></i></div>
+                        <div>
+                            <h5>Cave VIP d'Élite</h5>
+                            <span>Metro Tunnel • Nightclub & Lounge</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Chauffeurs courtois, véhicules propres avec Wi-Fi à bord et rafraîchissement offert. Transport sécurisé 24h/24 dans toute la ville de Bukavu."
+                    </p>
+                    <div class="reviewer-info">
+                        <div class="avatar-circle"><i class="fa-solid fa-taxi"></i></div>
+                        <div>
+                            <h5>Transport VIP 24/7</h5>
+                            <span>Metro Taxi Service • New York Style</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 (LAST): METRO TAXI SERVICE (NYC YELLOW & BLACK THEME) -->
+    <section id="taxi" class="section taxi-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge badge-yellow"><i class="fa-solid fa-taxi"></i> TRANSPORT URBAIN 24/7</span>
+                <h2 class="section-title">METRO TAXI SERVICE</h2>
+                <p class="section-subtitle">
+                    Inspiré des célèbres Taxis Jaunes & Noirs de New York. Bénéficiez du transport privé le plus moderne, sécurisé et ponctuel de la ville de Bukavu.
+                </p>
+            </div>
+
+            <div class="grid grid-2 taxi-grid">
+                <div class="taxi-info-card">
+                    <div class="flyer-preview">
+                        <img src="images/metro_taxi_flyer.jpg" alt="Affiche Officielle Metro Taxi Service" class="img-responsive rounded-shadow">
+                        <div class="flyer-badge">Affiche Officielle</div>
+                    </div>
+                    
+                    <div class="taxi-features mt-4">
+                        <h3><i class="fa-solid fa-crown text-yellow"></i> Des Prestations de Classe Royale</h3>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check-circle text-yellow"></i> <strong>Propreté & Ponctualité :</strong> Véhicules révisés et chauffeurs professionnels en uniforme.</li>
+                            <li><i class="fa-solid fa-wifi text-yellow"></i> <strong>Wi-Fi Gratuit à bord :</strong> Restez connecté pendant tous vos déplacements.</li>
+                            <li><i class="fa-solid fa-bottle-water text-yellow"></i> <strong>Rafraîchissement offert :</strong> Eau minérale glacée offerte à chaque course.</li>
+                            <li><i class="fa-solid fa-shield-halved text-yellow"></i> <strong>Sécurité 24h/24 :</strong> Géolocalisation GPS et assistance continue à Bukavu.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- TAXI FARE ESTIMATOR & E-COMMERCE ADD TO BAG -->
+                <div class="booking-card taxi-booking-card">
+                    <div class="card-header">
+                        <h3><i class="fa-solid fa-route text-yellow"></i> Calculer & Commander un Taxi</h3>
+                        <span class="badge badge-live">Calculateur en Direct</span>
+                    </div>
+                    <form id="taxiForm" onsubmit="handleTaxiBooking(event)">
+                        <div class="form-group">
+                            <label for="pickupLoc"><i class="fa-solid fa-location-dot text-yellow"></i> Lieu de Prise en Charge (Départ)</label>
+                            <select id="pickupLoc" onchange="calculateTaxiFare()" required>
+                                <option value="Av. Maniema / Metro Base">Av. Maniema / Ref. Ancien Negrita (Metro Base)</option>
+                                <option value="Place Mulamba">Place Mulamba</option>
+                                <option value="Labotte / Nya-Ngezi">Labotte / Nya-Ngezi</option>
+                                <option value="Port d'Ibanda / Beach Muhanzi">Port d'Ibanda / Beach Muhanzi</option>
+                                <option value="Kavumu Aéroport">Aéroport de Kavumu</option>
+                                <option value="Bagira Centre">Bagira Centre</option>
+                                <option value="Panzi / Hôpital">Panzi / Hôpital</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dropoffLoc"><i class="fa-solid fa-flag-checkered text-yellow"></i> Destination (Arrivée)</label>
+                            <select id="dropoffLoc" onchange="calculateTaxiFare()" required>
+                                <option value="Place Mulamba">Place Mulamba</option>
+                                <option value="Av. Maniema / Metro Base" selected>Av. Maniema / Metro Snack & Tunnel</option>
+                                <option value="Labotte / Nya-Ngezi">Labotte / Nya-Ngezi</option>
+                                <option value="Kavumu Aéroport">Aéroport de Kavumu</option>
+                                <option value="Bagira Centre">Bagira Centre</option>
+                                <option value="Panzi / Hôpital">Panzi / Hôpital</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="taxiType"><i class="fa-solid fa-car"></i> Catégorie Véhicule</label>
+                                <select id="taxiType" onchange="calculateTaxiFare()">
+                                    <option value="standard">Yellow Taxi Standard (Toyota)</option>
+                                    <option value="vip">VIP Executive Black & Gold</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="passengers"><i class="fa-solid fa-users"></i> Passagers</label>
+                                <select id="passengers">
+                                    <option value="1">1 Personne</option>
+                                    <option value="2">2 Personnes</option>
+                                    <option value="3">3 Personnes</option>
+                                    <option value="4">4 Personnes (Max)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="fare-estimation-box">
+                            <div class="fare-label">Prix Estimé du Trajet :</div>
+                            <div class="fare-amount" id="fareDisplay">$5.00 <span class="fare-cdf">(~14,000 CDF)</span></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-yellow-full btn-block">
+                            <i class="fa-solid fa-cart-plus"></i> Ajouter Course Taxi au Panier
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-COMMERCE SHOPPING BAG DRAWER (MON PANIER) -->
+    <div id="cartBackdrop" class="cart-backdrop" onclick="closeCartDrawer()"></div>
+    <div id="cartDrawer" class="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i class="fa-solid fa-bag-shopping text-yellow"></i> Mon Panier Metro Tunnel</h3>
+            <button class="btn-close-drawer" onclick="closeCartDrawer()">&times;</button>
+        </div>
+
+        <div class="cart-drawer-body">
+            <!-- Order Type Selector -->
+            <div class="order-type-selector">
+                <button class="order-type-btn active" onclick="setOrderType('delivery', this)">
+                    <i class="fa-solid fa-motorcycle"></i> Livraison
+                </button>
+                <button class="order-type-btn" onclick="setOrderType('dinein', this)">
+                    <i class="fa-solid fa-utensils"></i> Sur Place / Table
+                </button>
+                <button class="order-type-btn" onclick="setOrderType('takeaway', this)">
+                    <i class="fa-solid fa-person-walking-luggage"></i> À Emporter
+                </button>
+            </div>
+
+            <!-- Customer Details inside Cart -->
+            <div class="cart-customer-fields">
+                <div class="form-group mb-2">
+                    <label style="font-size:0.85rem;"><i class="fa-solid fa-user"></i> Votre Nom Complet</label>
+                    <input type="text" id="cartCustomerName" placeholder="Ex: Client Metro" class="cart-input">
+                </div>
+                <div class="form-group mb-2" id="deliveryAddressGroup">
+                    <label id="deliveryLabel" style="font-size:0.85rem;"><i class="fa-solid fa-location-dot"></i> Adresse de Livraison à Bukavu</label>
+                    <input type="text" id="cartCustomerAddress" placeholder="Ex: Av. Maniema N°45, Ibanda" class="cart-input">
+                </div>
+            </div>
+
+            <!-- Items List -->
+            <div id="cartItemsList" class="cart-items-container">
+                <!-- Dynamically generated via app.js -->
+            </div>
+        </div>
+
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-totals">
+                <div class="summary-row">
+                    <span>Sous-total :</span>
+                    <span id="cartSubtotalUSD">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Equivalent CDF :</span>
+                    <span id="cartSubtotalCDF" class="text-muted">~0 CDF</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>TOTAL À PAYER :</span>
+                    <div>
+                        <strong id="cartTotalUSD" class="text-yellow">$0.00</strong>
+                        <div id="cartTotalCDF" class="text-muted-sm">~0 CDF</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-momo-checkout btn-block mt-3" onclick="proceedToCheckoutFromCart()">
+                <i class="fa-solid fa-credit-card"></i> Procéder au Paiement Mobile Money
+            </button>
+        </div>
+    </div>
+
+    <!-- FLOATING CART BAG BUTTON -->
+    <button class="floating-bag-btn" onclick="toggleCartDrawer()" title="Ouvrir mon Panier">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="floating-bag-badge" id="floatCartBadge">0</span>
+    </button>
+
+    <!-- MOBILE MONEY CHECKOUT MODAL (INTERACTIVE SIMULATOR) -->
+    <div id="momoModal" class="modal-backdrop" style="display: none;">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeCheckoutModal()">&times;</button>
+            
+            <div class="modal-header text-center">
+                <div class="momo-icon-circle"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <h3>Paiement Sécurisé Mobile Money</h3>
+                <p id="momoOrderTitle">Commande Est Metro Tunnel</p>
+            </div>
+
+            <div class="momo-summary-box">
+                <div class="summary-line">
+                    <span>Résumé de la commande :</span>
+                    <strong id="momoServiceName">Est Metro Tunnel</strong>
+                </div>
+                <div class="summary-line">
+                    <span>Montant Total :</span>
+                    <strong class="total-price" id="momoAmount">$0.00 USD (~0 CDF)</strong>
+                </div>
+                <div class="summary-line">
+                    <span>Bénéficiaire Officiel :</span>
+                    <span class="boss-num-tag"><i class="fa-solid fa-building"></i> Est Metro Tunnel Bukavu</span>
+                </div>
+            </div>
+
+            <div class="momo-provider-select">
+                <label>Choisissez votre réseau de Paiement :</label>
+                <div class="provider-options">
+                    <div class="provider-card active" onclick="selectProvider('airtel', this)">
+                        <div class="provider-logo airtel-bg"><i class="fa-solid fa-signal"></i></div>
+                        <span>Airtel Money</span>
+                    </div>
+                    <div class="provider-card" onclick="selectProvider('mpesa', this)">
+                        <div class="provider-logo mpesa-bg"><i class="fa-solid fa-mobile"></i></div>
+                        <span>M-Pesa</span>
+                    </div>
+                    <div class="provider-card" onclick="selectProvider('orange', this)">
+                        <div class="provider-logo orange-bg"><i class="fa-solid fa-wifi"></i></div>
+                        <span>Orange Money</span>
+                    </div>
+                </div>
+            </div>
+
+            <form id="momoForm" onsubmit="processMobileMoneyPayment(event)">
+                <div class="form-group">
+                    <label for="payerPhone"><i class="fa-solid fa-phone"></i> Numéro Téléphone Mobile Money (RDC)</label>
+                    <input type="tel" id="payerPhone" placeholder="+243 99X XXX XXX" value="+243 998 874 097" required>
+                </div>
+
+                <button type="submit" class="btn btn-momo-pay btn-block" id="paySubmitBtn">
+                    <i class="fa-solid fa-lock"></i> Valider & Demander le Code PIN
+                </button>
+            </form>
+
+            <div id="momoStatusBox" class="momo-status-box" style="display: none;">
+                <div class="spinner"></div>
+                <p id="momoStatusText">Traitement de la demande...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER & DIRECT CONTACT -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>EST METRO TUNNEL BUKAVU</h3>
+                    <p><em>"Chez nous, le client est Roi..."</em></p>
+                    <p class="footer-address">
+                        <i class="fa-solid fa-location-dot text-yellow"></i> Av. Maniema / Ref. Ancien Negrita, Bukavu, RDC
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services Principaux</h4>
+                    <ul>
+                        <li><a href="#restaurant">Metro Snack Bar & Restaurant</a></li>
+                        <li><a href="#club">Metro Tunnel Nightclub & VIP Lounge</a></li>
+                        <li><a href="#engagements">Nos Engagements & Qualités</a></li>
+                        <li><a href="#taxi">Metro Taxi Service 24/7</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact Direction & Support</h4>
+                    <p><i class="fa-solid fa-phone text-yellow"></i> Téléphone : +243 998 874 097</p>
+                    <p><i class="fa-brands fa-whatsapp text-green"></i> WhatsApp Direct : +243 998 874 097</p>
+                    <div class="social-icons mt-3">
+                        <a href="https://wa.me/243998874097" target="_blank" title="WhatsApp Direct"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 EST METRO TUNNEL BUKAVU. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
